@@ -1,0 +1,1 @@
+const e=t=>new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0}).format(t/100),n=t=>new Intl.NumberFormat("en-US").format(t),r=t=>new Intl.NumberFormat("en-US",{style:"percent",maximumFractionDigits:1}).format(t);export{n as i,e as m,r as p};
